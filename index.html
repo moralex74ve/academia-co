@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMIÈRE Academy of Arts — Donde cada talento encuentra su escenario</title>
+  <meta name="description" content="Academia de artes para niños y jóvenes: música, danza, canto y artes visuales en un espacio 100% seguro y certificado. Prueba tu primera clase gratis.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%231A1A2E'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23E8B84B'%3E♪%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ══════════════ NAVEGACIÓN ══════════════ -->
+  <header class="nav" id="top">
+    <div class="nav__inner container">
+      <a class="nav__logo" href="#inicio" aria-label="LUMIÈRE Academy of Arts — inicio">
+        <span class="nav__logo-mark" aria-hidden="true">♪</span>
+        <span class="nav__logo-text">Lumière<small>Academy of Arts</small></span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="navMenu" aria-label="Navegación principal">
+        <a href="#disciplinas">Programas</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#seguridad">Seguridad</a>
+        <a href="#profesores">Maestros</a>
+        <a href="#galeria">Galería</a>
+        <a class="btn btn--gold btn--sm" href="#inscripcion">Inscríbete</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ══════════════ 1 · HERO ══════════════ -->
+    <section class="hero" id="inicio">
+      <!-- Collage parallax: capas que se mueven al hacer scroll -->
+      <div class="hero__collage" aria-hidden="true">
+        <div class="hero__layer hero__layer--dancer" data-parallax="0.25">
+          <!-- Reemplaza por: assets/images/hero/bailarina.jpg -->
+          <img src="assets/images/hero/bailarina.jpg" alt="" loading="eager"
+               onerror="this.remove()">
+        </div>
+        <div class="hero__layer hero__layer--violin" data-parallax="0.45">
+          <!-- Reemplaza por: assets/images/hero/violin.jpg -->
+          <img src="assets/images/hero/violin.jpg" alt="" loading="eager"
+               onerror="this.remove()">
+        </div>
+        <div class="hero__layer hero__layer--paint" data-parallax="0.6">
+          <!-- Reemplaza por: assets/images/hero/paleta.jpg -->
+          <img src="assets/images/hero/paleta.jpg" alt="" loading="eager"
+               onerror="this.remove()">
+        </div>
+        <div class="hero__glow" ></div>
+        <div class="hero__particles" id="heroParticles"></div>
+      </div>
+
+      <!-- Sello de seguridad flotante -->
+      <div class="hero__seal" role="note" aria-label="Espacio certificado y seguro">
+        <svg viewBox="0 0 24 24" class="hero__seal-icon" aria-hidden="true">
+          <path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5l8-3z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M8.5 12l2.4 2.4L15.5 9.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span>Espacio<br>Certificado y Seguro</span>
+      </div>
+
+      <div class="hero__content container reveal">
+        <p class="hero__eyebrow script-font">LUMIÈRE Academy of Arts</p>
+        <h1 class="hero__title">Donde cada talento<br><em>encuentra su escenario</em></h1>
+        <p class="hero__subtitle">Música · Danza · Artes Visuales · Canto — en un espacio <strong>100% seguro y certificado</strong>.</p>
+        <div class="hero__actions">
+          <a class="btn btn--gold btn--lg" href="https://forms.tuacademia.com/inscripcion" target="_blank" rel="noopener">✦ Inscríbete Ahora</a>
+          <a class="btn btn--ghost btn--lg" href="#disciplinas">Conoce Nuestros Programas</a>
+        </div>
+      </div>
+
+      <a class="hero__scroll-hint" href="#confianza" aria-label="Desplázate hacia abajo">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ══════════════ 2 · BARRA DE CONFIANZA ══════════════ -->
+    <aside class="trustbar" id="confianza" aria-label="Razones para confiar en nosotros">
+      <ul class="trustbar__list container">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></svg>
+          Cámaras de seguridad 24/7
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6S13.9 16 14.5 19M15 14.6c2.3.1 4.2 1.5 4.8 4.4"/></svg>
+          Acceso controlado para padres
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.2V3h6v1.2M9 12l2 2 4-4"/></svg>
+          Profesores certificados y verificados
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.3-7-9.5C5 7.5 7 5.5 9.5 5.5c1.4 0 2.5.7 2.5.7s1.1-.7 2.5-.7C17 5.5 19 7.5 19 10.5 19 15.7 12 20 12 20z"/><path d="M4 12h4l1.5-3 3 6 1.5-3h6"/></svg>
+          Protocolos de emergencia activos
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="6"/><path d="M9.8 10l1.6 1.6 2.8-2.8M9 15.5L7.5 21l4.5-2.4L16.5 21 15 15.5"/></svg>
+          Instalaciones auditadas anualmente
+        </li>
+      </ul>
+    </aside>
+
+    <!-- Contadores animados -->
+    <section class="stats" aria-label="Lumière en números">
+      <div class="stats__grid container">
+        <div class="stat reveal"><span class="stat__num" data-count="500" data-prefix="+">0</span><span class="stat__label">alumnos felices</span></div>
+        <div class="stat reveal"><span class="stat__num" data-count="12" data-prefix="+">0</span><span class="stat__label">instrumentos</span></div>
+        <div class="stat reveal"><span class="stat__num" data-count="7">0</span><span class="stat__label">disciplinas</span></div>
+        <div class="stat stat--safe reveal"><span class="stat__num" data-count="100" data-suffix="%">0</span><span class="stat__label">seguro</span></div>
+      </div>
+    </section>
+
+    <!-- ══════════════ 3 · DISCIPLINAS ══════════════ -->
+    <section class="section disciplinas" id="disciplinas">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="script-font section__kicker">Descubre tu arte</p>
+          <h2 class="section__title">Siete caminos, <em>una pasión</em></h2>
+          <p class="section__lead">Cada disciplina está diseñada por edades y niveles, con grupos reducidos para una atención verdaderamente personal.</p>
+        </header>
+
+        <div class="cards-grid">
+          <!-- Tarjeta: Instrumentos -->
+          <article class="card reveal" style="--accent:#E8B84B">
+            <div class="card__media">
+              <img src="assets/images/disciplinas/instrumentos.jpg" alt="Músico joven tocando piano con luz dramática lateral" loading="lazy" onerror="this.remove()">
+            </div>
+            <div class="card__body">
+              <span class="card__icon" aria-hidden="true">🎸</span>
+              <h3>Instrumentos</h3>
+              <p>Guitarra, piano, violín, batería y más: clases individuales y de conjunto, desde la primera nota hasta el escenario.</p>
+            </div>
+          </article>
+          <!-- Tarjeta: Canto -->
+          <article class="card reveal" style="--accent:#6C63FF">
+            <div class="card__media">
+              <img src="assets/images/disciplinas/canto.jpg" alt="Cantante con micrófono en escenario iluminado" loading="lazy" onerror="this.remove()">
+            </div>
+            <div class="card__body">
+              <span class="card__icon" aria-hidden="true">🎤</span>
+              <h3>Canto</h3>
+              <p>Técnica vocal saludable, interpretación y confianza escénica. Coros y solistas con presentaciones cada semestre.</p>
+            </div>
+          </article>
+          <!-- Tarjeta: Pintura -->
+          <article class="card reveal" style="--accent:#FF8C42">
+            <div class="card__media">
+              <img src="assets/images/disciplinas/pintura.jpg" alt="Lienzo colorido con manos de niño pintando" loading="lazy" onerror="this.remove()">
+            </div>
+            <div class="card__body">
+              <span class="card__icon" aria-hidden="true">🎨</span>
+              <h3>Pintura</h3>
+              <p>Color, textura y libertad creativa con materiales profesionales y exposiciones abiertas a las familias.</p>
+            </div>
+          </article>
+          <!-- Tarjeta: Dibujo -->
+          <article class="card reveal" style="--accent:#00C9A7">
+            <div class="card__media">
+              <img src="assets/images/disciplinas/dibujo.jpg" alt="Boceto artístico en proceso sobre mesa de trabajo" loading="lazy" onerror="this.remove()">
+            </div>
+            <div class="card__body">
+              <span class="card__icon" aria-hidden="true">✏️</span>
+              <h3>Dibujo</h3>
+              <p>Del trazo a la forma: perspectiva, retrato e ilustración, construyendo un portafolio personal desde el primer día.</p>
+            </div>
+          </article>
+          <!-- Tarjeta: Danza Contemporánea -->
+          <article class="card reveal" style="--accent:#C74B8F">
+            <div class="card__media">
+              <img src="assets/images/disciplinas/danza-contemporanea.jpg" alt="Bailarines en movimiento fluido con telas" loading="lazy" onerror="this.remove()">
+            </div>
+            <div class="card__body">
+              <span class="card__icon" aria-hidden="true">💃</span>
+              <h3>Danza Contemporánea</h3>
+              <p>Movimiento fluido, improvisación y expresión corporal para conectar técnica con emociones.</p>
+            </div>
+          </article>
+          <!-- Tarjeta: Danza Urbana -->
+          <article class="card reveal" style="--accent:#FF4D6D">
+            <div class="card__media">
+              <img src="assets/images/disciplinas/danza-urbana.jpg" alt="Grupo de jóvenes bailarines de hip-hop bailando en la calle" loading="lazy" onerror="this.remove()">
+            </div>
+            <div class="card__body">
+              <span class="card__icon" aria-hidden="true">🕺</span>
+              <h3>Danza Urbana</h3>
+              <p>Hip-hop, breaking y street dance: energía, ritmo y trabajo en crew con coreografías para el escenario.</p>
+            </div>
+          </article>
+          <!-- Tarjeta: Danza Clásica -->
+          <article class="card reveal" style="--accent:#7EC8E3">
+            <div class="card__media">
+              <img src="assets/images/disciplinas/danza-clasica.jpg" alt="Bailarina en arabesque con tutú bajo luz cenital" loading="lazy" onerror="this.remove()">
+            </div>
+            <div class="card__body">
+              <span class="card__icon" aria-hidden="true">🩰</span>
+              <h3>Danza Clásica</h3>
+              <p>Ballet con método progresivo y examen anual ante jurado externo, en aulas con piso profesional.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Carrusel masonry automático de alumnos -->
+      <div class="strip" aria-label="Fotografías de alumnos practicando">
+        <div class="strip__track" id="studentsStrip">
+          <!-- Duplicado por JS para el bucle infinito · reemplaza por fotos reales -->
+          <figure class="strip__item t-1"><img src="assets/images/alumnos/alumno-1.jpg" alt="Alumno practicando piano" loading="lazy" onerror="this.parentNode.classList.add('ph','ph-1'); this.remove()"></figure>
+          <figure class="strip__item t-2"><img src="assets/images/alumnos/alumno-2.jpg" alt="Clase de danza clásica en el estudio" loading="lazy" onerror="this.parentNode.classList.add('ph','ph-2'); this.remove()"></figure>
+          <figure class="strip__item t-3"><img src="assets/images/alumnos/alumno-3.jpg" alt="Taller de pintura infantil" loading="lazy" onerror="this.parentNode.classList.add('ph','ph-3'); this.remove()"></figure>
+          <figure class="strip__item t-4"><img src="assets/images/alumnos/alumno-4.jpg" alt="Ensayo de canto coral" loading="lazy" onerror="this.parentNode.classList.add('ph','ph-4'); this.remove()"></figure>
+          <figure class="strip__item t-5"><img src="assets/images/alumnos/alumno-5.jpg" alt="Ensemble de cuerdas juvenil" loading="lazy" onerror="this.parentNode.classList.add('ph','ph-5'); this.remove()"></figure>
+          <figure class="strip__item t-6"><img src="assets/images/alumnos/alumno-6.jpg" alt="Bailarines de contemporáneo ensayando" loading="lazy" onerror="this.parentNode.classList.add('ph','ph-6'); this.remove()"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ 4 · INSTRUMENTOS & DANZA (cinematográfico) ══════════════ -->
+    <section class="split" id="experiencia">
+      <div class="split__half split__half--left">
+        <!-- Reemplaza por: assets/images/experiencia/orquesta.jpg -->
+        <img src="assets/images/experiencia/orquesta.jpg" alt="Orquesta juvenil con violines, flautas y cellos bajo luz cálida de atardecer" loading="lazy" onerror="this.remove()">
+        <div class="split__overlay">
+          <h3>Más de <strong>12 instrumentos</strong> disponibles</h3>
+          <p>— desde tu primera nota hasta tu primer concierto.</p>
+        </div>
+      </div>
+      <div class="split__half split__half--right">
+        <!-- Reemplaza por: assets/images/experiencia/danza.jpg -->
+        <img src="assets/images/experiencia/danza.jpg" alt="Clase de danza con espejos de piso a techo, barras de ballet y bailarinas en movimiento" loading="lazy" onerror="this.remove()">
+        <div class="split__overlay">
+          <h3>Danza clásica y contemporánea</h3>
+          <p>— técnica, expresión y libertad en cada paso.</p>
+        </div>
+      </div>
+
+      <!-- Círculo pulsante central -->
+      <a class="split__pulse" href="https://forms.tuacademia.com/inscripcion" target="_blank" rel="noopener">
+        <span class="split__pulse-ring" aria-hidden="true"></span>
+        <span class="split__pulse-ring split__pulse-ring--delay" aria-hidden="true"></span>
+        ¡Prueba tu primera clase <strong>GRATIS</strong>!
+      </a>
+
+      <!-- Decoración flotante -->
+      <svg class="floaty floaty--note1" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18.5A2.5 2.5 0 1 1 6.5 16H8V4l11-2v12.5A2.5 2.5 0 1 1 16.5 12H19V5.2L10 6.8z"/></svg>
+      <svg class="floaty floaty--note2" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18.5A2.5 2.5 0 1 1 6.5 16H8V4l11-2v12.5A2.5 2.5 0 1 1 16.5 12H19V5.2L10 6.8z"/></svg>
+      <svg class="floaty floaty--dancer" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="40" cy="10" r="5"/>
+        <path d="M38 16c-6 4-12 6-22 8 8 1 14 0 19-2-3 6-8 10-14 14 7-2 13-6 17-12l4 10c-2 6-6 12-12 18 7-3 13-9 16-17l3 9c-1 5-3 10-7 15 6-4 10-10 11-17l-5-26z" opacity=".85"/>
+      </svg>
+      <svg class="floaty floaty--sparkle" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
+    </section>
+
+    <!-- ══════════════ 5 · SEGURIDAD ══════════════ -->
+    <section class="security" id="seguridad">
+      <canvas class="security__stars" id="securityStars" aria-hidden="true"></canvas>
+      <div class="container">
+        <header class="section__head section__head--light reveal">
+          <span class="security__shield" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5l8-3z"/><path d="M8.5 12l2.4 2.4L15.5 9.8" fill="none" stroke="#1A1A2E" stroke-width="2" stroke-linecap="round"/></svg>
+          </span>
+          <p class="script-font section__kicker">Nuestra prioridad número uno</p>
+          <h2 class="section__title">Tu seguridad no es un extra,<br><em>es nuestra base</em></h2>
+        </header>
+
+        <div class="security__grid">
+          <article class="glass-card reveal">
+            <span class="glass-card__icon" aria-hidden="true">📹</span>
+            <h3>Vigilancia Inteligente</h3>
+            <p>Circuito cerrado de cámaras HD en todas las aulas, pasillos y áreas comunes. Los padres pueden solicitar acceso en tiempo real.</p>
+          </article>
+          <article class="glass-card reveal">
+            <span class="glass-card__icon" aria-hidden="true">🚪</span>
+            <h3>Control de Acceso Biométrico</h3>
+            <p>Entrada y salida registrada con huella digital o código QR personalizado. Nadie entra ni sale sin autorización.</p>
+          </article>
+          <article class="glass-card reveal">
+            <span class="glass-card__icon" aria-hidden="true">👩‍⚕️</span>
+            <h3>Bienestar Integral</h3>
+            <p>Psicólogo infantil en planta, protocolos anti-bullying, seguro médico incluido y simulacros mensuales.</p>
+          </article>
+        </div>
+
+        <figure class="testimonial reveal">
+          <blockquote>
+            <p class="testimonial__quote">“Elegí Lumière porque es la única academia donde siento que mi hija está tan segura como en casa.”</p>
+          </blockquote>
+          <figcaption class="testimonial__author">
+            <span class="testimonial__avatar" aria-hidden="true">MG<img src="assets/images/testimonios/maria-g.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+            <span><strong>María G.</strong><br>madre de alumna de danza</span>
+          </figcaption>
+        </figure>
+
+        <p class="security__cta reveal">
+          <a class="btn btn--outline-light" href="#seguridad-completa">Conoce nuestro Protocolo de Seguridad Completo →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ══════════════ 6 · PROFESORES ══════════════ -->
+    <section class="section teachers" id="profesores">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="script-font section__kicker">Maestros que inspiran</p>
+          <h2 class="section__title">Artistas <em>y mentores</em></h2>
+        </header>
+
+        <div class="carousel" id="teachersCarousel">
+          <button class="carousel__btn carousel__btn--prev" data-dir="-1" aria-label="Anterior profesor">‹</button>
+
+          <ul class="carousel__track" tabindex="0" aria-label="Lista de profesores, desliza horizontalmente">
+            <li class="teacher reveal">
+              <span class="teacher__avatar teacher__avatar--1">EV<img src="assets/images/profesores/elena-v.jpg" alt="Foto de Elena Vargas" loading="lazy" onerror="this.remove()"></span>
+              <h3>Elena Vargas</h3>
+              <p class="teacher__role">Danza Clásica</p>
+              <p class="teacher__meta">18 años de experiencia</p>
+              <p class="teacher__fun">✨ Ex primera bailarina del Teatro Municipal</p>
+            </li>
+            <li class="teacher reveal">
+              <span class="teacher__avatar teacher__avatar--2">RM<img src="assets/images/profesores/rafael-m.jpg" alt="Foto de Rafael Mendoza" loading="lazy" onerror="this.remove()"></span>
+              <h3>Rafael Mendoza</h3>
+              <p class="teacher__role">Violín y Cuerdas</p>
+              <p class="teacher__meta">15 años de experiencia</p>
+              <p class="teacher__fun">🎻 Ex primer violín de la Orquesta Nacional</p>
+            </li>
+            <li class="teacher reveal">
+              <span class="teacher__avatar teacher__avatar--3">SC<img src="assets/images/profesores/sofia-c.jpg" alt="Foto de Sofía Cabrera" loading="lazy" onerror="this.remove()"></span>
+              <h3>Sofía Cabrera</h3>
+              <p class="teacher__role">Canto y Técnica Vocal</p>
+              <p class="teacher__meta">12 años de experiencia</p>
+              <p class="teacher__fun">🎶 Ha dirigido coros infantiles en 3 países</p>
+            </li>
+            <li class="teacher reveal">
+              <span class="teacher__avatar teacher__avatar--4">DT<img src="assets/images/profesores/diego-t.jpg" alt="Foto de Diego Torres" loading="lazy" onerror="this.remove()"></span>
+              <h3>Diego Torres</h3>
+              <p class="teacher__role">Piano y Teoría</p>
+              <p class="teacher__meta">14 años de experiencia</p>
+              <p class="teacher__fun">🎹 Compuso la banda sonora de dos cortometrajes</p>
+            </li>
+            <li class="teacher reveal">
+              <span class="teacher__avatar teacher__avatar--5">LR<img src="assets/images/profesores/lucia-r.jpg" alt="Foto de Lucía Rojas" loading="lazy" onerror="this.remove()"></span>
+              <h3>Lucía Rojas</h3>
+              <p class="teacher__role">Artes Visuales</p>
+              <p class="teacher__meta">10 años de experiencia</p>
+              <p class="teacher__fun">🖼️ Sus murales viven en cuatro ciudades</p>
+            </li>
+            <li class="teacher reveal">
+              <span class="teacher__avatar teacher__avatar--6">AP<img src="assets/images/profesores/andres-p.jpg" alt="Foto de Andrés Peña" loading="lazy" onerror="this.remove()"></span>
+              <h3>Andrés Peña</h3>
+              <p class="teacher__role">Danza Contemporánea</p>
+              <p class="teacher__meta">11 años de experiencia</p>
+              <p class="teacher__fun">🌀 Giró con una compañía europea de dance-theater</p>
+            </li>
+          </ul>
+
+          <button class="carousel__btn carousel__btn--next" data-dir="1" aria-label="Siguiente profesor">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ 7 · GALERÍA ══════════════ -->
+    <section class="section gallery" id="galeria">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="script-font section__kicker">Momentos que hablan por sí solos</p>
+          <h2 class="section__title">Recitales, telones <em>y pinceladas</em></h2>
+        </header>
+
+        <div class="masonry">
+          <!-- Cada item abre el lightbox · reemplaza src por fotos reales -->
+          <figure class="masonry__item h-tall reveal" data-caption="Recital de piano — Gala de invierno">
+            <img src="assets/images/galeria/recital-piano.jpg" alt="Recital de piano en la gala de invierno" loading="lazy" onerror="this.parentNode.classList.add('ph','ph-1'); this.remove()">
+            <figcaption>Recital de piano</figcaption>
+          </figure>
+          <figure class="masonry__item reveal" data-caption="Presentación de danza en el teatro">
+            <img src="assets/images/galeria/teatro-danza.jpg" alt="Presentación de danza en teatro" loading="lazy" onerror="this.parentNode.classList.add('ph','ph-2'); this.remove()">
+            <figcaption>Danza en el teatro</figcaption>
+          </figure>
+          <figure class="masonry__item h-med reveal" data-caption="Exposición de pintura de alumnos">
+            <span class="masonry__video-badge" aria-label="Video corto">▶</span>
+            <img src="assets/images/galeria/expo-pintura.jpg" alt="Exposición de pintura de alumnos" loading="lazy" onerror="this.parentNode.classList.add('ph','ph-3'); this.remove()">
+            <figcaption>Expo de pintura</figcaption>
+          </figure>
+          <figure class="masonry__item reveal" data-caption="Ensayo de canto coral">
+            <img src="assets/images/galeria/canto-ensayo.jpg" alt="Ensayo de canto" loading="lazy" onerror="this.parentNode.classList.add('ph','ph-4'); this.remove()">
+            <figcaption>Ensayo de canto</figcaption>
+          </figure>
+          <figure class="masonry__item h-tall reveal" data-caption="Conjunto de cámara juvenil">
+            <img src="assets/images/galeria/orquesta.jpg" alt="Conjunto de cámara juvenil" loading="lazy" onerror="this.parentNode.classList.add('ph','ph-5'); this.remove()">
+            <figcaption>Cámara juvenil</figcaption>
+          </figure>
+          <figure class="masonry__item h-med reveal" data-caption="Clase abierta de ballet">
+            <span class="masonry__video-badge" aria-label="Video corto">▶</span>
+            <img src="assets/images/galeria/clase-ballet.jpg" alt="Clase abierta de ballet" loading="lazy" onerror="this.parentNode.classList.add('ph','ph-6'); this.remove()">
+            <figcaption>Clase de ballet</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ 8 · INSCRIPCIÓN ══════════════ -->
+    <section class="signup" id="inscripcion">
+      <div class="container signup__grid">
+        <div class="signup__form-wrap reveal">
+          <h2 class="section__title section__title--light">🌟 ¡El escenario te espera!<br>Inscríbete hoy</h2>
+
+          <form class="signup__form" id="signupForm" novalidate
+                action="https://forms.tuacademia.com/inscripcion" method="get">
+            <div class="field">
+              <label for="alumno">Nombre del alumno</label>
+              <input type="text" id="alumno" name="alumno" required autocomplete="off" placeholder="Ej. Valentina Ríos">
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="edad">Edad</label>
+                <input type="number" id="edad" name="edad" min="3" max="25" required placeholder="8">
+              </div>
+              <div class="field">
+                <label for="disciplina">Disciplina de interés</label>
+                <select id="disciplina" name="disciplina" required>
+                  <option value="" selected disabled>Elige una…</option>
+                  <option>Instrumentos</option>
+                  <option>Canto</option>
+                  <option>Pintura</option>
+                  <option>Dibujo</option>
+                  <option>Danza Contemporánea</option>
+                  <option>Danza Clásica</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="tutor">Nombre del padre / tutor</label>
+              <input type="text" id="tutor" name="tutor" required placeholder="Ej. Carla Ríos">
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" required placeholder="+52 55 0000 0000">
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="tutor@correo.com">
+              </div>
+            </div>
+            <button class="btn btn--dark btn--lg btn--block" type="submit">📝 Enviar solicitud de inscripción</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+
+          <p class="signup__alt">¿Prefieres el formulario completo?
+            <a href="https://forms.tuacademia.com/inscripcion" target="_blank" rel="noopener">Ábrelo aquí ↗</a></p>
+        </div>
+
+        <div class="signup__visual reveal">
+          <!-- Reemplaza por: assets/images/inscripcion/nino-feliz.jpg -->
+          <img src="assets/images/inscripcion/nino-feliz.jpg" alt="Niño sonriendo mientras sostiene un instrumento" loading="lazy" onerror="this.remove()">
+          <p class="signup__note script-font">Cupos limitados por grupo para garantizar atención personalizada y seguridad. <strong>¡No te quedes fuera!</strong></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════ 9 · FOOTER ══════════════ -->
+  <footer class="footer" id="contacto">
+    <div class="container footer__grid">
+      <div class="footer__col footer__col--wide">
+        <h4>Encuéntranos</h4>
+        <div class="footer__map">
+          <iframe title="Mapa de ubicación de Lumière Academy en La Candelaria, Bogotá"
+                  src="https://www.google.com/maps?q=La%20Candelaria%2C%20Bogot%C3%A1%2C%20Colombia&z=15&output=embed"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                  onerror="this.parentNode.classList.add('map-fallback')"></iframe>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Horarios</h4>
+        <ul>
+          <li>Lunes a viernes · 9:00 – 20:00</li>
+          <li>Sábados · 9:00 – 14:00</li>
+          <li>Domingos · cerrado</li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Síguenos</h4>
+        <ul class="footer__social">
+          <li><a href="#" aria-label="Instagram">📸 Instagram</a></li>
+          <li><a href="#" aria-label="TikTok">🎵 TikTok</a></li>
+          <li><a href="#" aria-label="YouTube">▶️ YouTube</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:hola@lumiere.academy">hola@lumiere.academy</a></li>
+          <li><a href="tel:+575700000000">+57 570 000 0000</a></li>
+          <li>Calle 10 #4-20, La Candelaria, Bogotá D.C.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__seal">
+      <span aria-hidden="true">🛡️</span> Academia Certificada en Seguridad Infantil
+    </div>
+
+    <div class="footer__bottom container">
+      <p class="footer__phrase script-font">“Porque el talento florece donde hay confianza.”</p>
+      <p class="footer__copy">© <span id="year">2026</span> Lumière Academy of Arts. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a class="whatsapp-fab" href="https://wa.me/575700000000?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Lumi%C3%A8re%20Academy"
+     target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3zm4.6 12.4c-.2.6-1.2 1.1-1.7 1.1-.5.1-1 .1-1.7-.1a11 11 0 0 1-4-2.6 9.4 9.4 0 0 1-1.9-3c-.2-.6-.2-1.2 0-1.7.2-.4.6-.8.9-1 .2-.2.5-.2.7-.1.2 0 .4.2.6.6l.6 1.4c.1.3 0 .5-.1.7l-.4.5c-.1.2-.2.4 0 .6.5.9 1.4 1.8 2.4 2.3.2.1.4.1.6-.1l.5-.5c.2-.2.4-.2.6-.1l1.4.7c.3.2.5.3.5.5.1.3 0 .7-.1 1z"/></svg>
+  </a>
+
+  <!-- Lightbox de galería -->
+  <dialog class="lightbox" id="lightbox" aria-modal="true" aria-label="Visor de galería">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar visor">×</button>
+    <div class="lightbox__stage ph ph-1" id="lightboxStage"></div>
+    <p class="lightbox__caption" id="lightboxCaption"></p>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
